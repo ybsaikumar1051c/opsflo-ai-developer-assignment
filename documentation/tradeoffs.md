@@ -23,3 +23,9 @@
 **500 character chunks.** Small chunks make the search more exact, but some of them end up with two short topics in them.
 
 **Checking citations in code.** This is safer than relying on the prompt alone. It could sometimes refuse a valid question that is worded strangely, which I think is better than a made-up answer about machine safety.
+
+## Web page
+
+**Streamlit instead of a separate frontend and API.** It is one Python file that reuses the code from both tasks. It gives less control over the design and wouldn't suit a large application.
+
+**Temporary storage per visitor.** The page is public, so visitors shouldn't see each other's complaints. The downside is that complaints disappear when the session ends. The command-line version keeps them.

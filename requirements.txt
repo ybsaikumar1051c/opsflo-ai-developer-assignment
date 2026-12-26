@@ -8,3 +8,5 @@ python-dotenv==1.2.5
 # ChromaDB's embedding model does not work with tokenizers 1.x
 tokenizers==0.23.3
 pytest==9.2.0
+# Web page (app.py)
+streamlit==1.69.0
