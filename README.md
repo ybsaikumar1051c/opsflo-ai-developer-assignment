@@ -1,56 +1,49 @@
 # OpsFlo AI Developer Intern Assignment
 
-My implementation of the OpsFlo AI Developer technical assessment.
+This repo has my two tasks for the OpsFlo technical assessment:
 
-## Selected tasks
+- [Task 1 - Intelligent Maintenance Agent](task-1-maintenance-agent/): takes a maintenance complaint, works out the category and priority, and saves it to a database.
+- [Task 4 - RAG Assistant](task-4-rag-assistant/): answers maintenance questions from a small set of documents, and says so when the answer isn't in them.
 
-- **Task 1: Intelligent Maintenance Agent** - [task-1-maintenance-agent](task-1-maintenance-agent/)
-- **Task 4: Retrieval-Based AI Assistant (RAG)** - [task-4-rag-assistant](task-4-rag-assistant/)
-
-## Technologies
-
-Python, Google Gemini API, LangChain, ChromaDB, Pydantic, SQLite, pytest
-
-## Project structure
-
-```
-task-1-maintenance-agent/   Complaint classification, JSON output, SQLite storage
-task-4-rag-assistant/       Document retrieval and grounded answers
-documentation/              Architecture, assumptions, trade-offs, improvements
-requirements.txt            Dependencies for both tasks
-```
+Both are command-line programs in Python and use Gemini as the LLM. Task 1 stores data in SQLite. Task 4 uses LangChain and ChromaDB.
 
 ## Setup
 
-Requires Python 3.10+ and a [Gemini API key](https://aistudio.google.com/apikey).
-From this folder:
+You need Python 3.10 or newer and a Gemini API key (free from [Google AI Studio](https://aistudio.google.com/apikey)).
 
 ```
 python -m venv venv
-venv\Scripts\activate          # Windows
-source venv/bin/activate       # Mac/Linux
+venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-In each task folder, copy `.env.example` to `.env` and add your key. Git ignores `.env`.
+On Mac/Linux, activate with `source venv/bin/activate`.
 
-## Running and testing
+Then, in each task folder, copy `.env.example` to `.env` and put your key in it.
+
+## Running
 
 ```
-cd task-1-maintenance-agent    # or task-4-rag-assistant
+cd task-1-maintenance-agent
 python main.py
-python -m pytest
 ```
 
-Each task folder's README has all the options and test results.
+Task 4 works the same way from its own folder. To run the tests, use `python -m pytest` inside either folder. They don't need an API key.
 
-## Sample inputs and outputs
+If you just want to see what the programs do, look in the `sample_inputs` and `sample_outputs` folders. The outputs are from real runs.
 
-See `sample_inputs/` and `sample_outputs/` in each task folder.
+## Folders
 
-## Documentation
+```
+task-1-maintenance-agent/
+task-4-rag-assistant/
+documentation/
+requirements.txt        (covers both tasks)
+```
+
+## Notes on the design
 
 - [Architecture](documentation/architecture.md)
 - [Assumptions](documentation/assumptions.md)
 - [Trade-offs](documentation/tradeoffs.md)
-- [Production improvements](documentation/production_improvements.md)
+- [What I would improve for production](documentation/production_improvements.md)

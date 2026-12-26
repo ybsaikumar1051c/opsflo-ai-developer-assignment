@@ -1,26 +1,24 @@
-# Production improvements
+# What I would improve for production
 
 ## Task 1
 
-1. **Measure accuracy** on a labelled set of real complaints, and re-run it whenever the
-   prompt or model changes.
-2. **Human review** of High-priority, Unknown and rule-classified records.
-3. **Re-classify fallback records** once the LLM is available again.
-4. **Equipment context**: capture a machine ID and use its criticality and history when
-   setting the priority.
-5. **API with authentication** in place of the command line, and PostgreSQL in place of SQLite.
-6. **Monitoring** of fallback rate, latency, API errors and cost.
-7. **Privacy**: remove personal data before calling the external API.
-8. **Alerts** to the maintenance team for High-priority complaints.
+The first thing would be a set of real complaints with the correct labels, to measure how often it is right. After that:
+
+- Have a person check High and Unknown complaints, and anything classified by the backup rules.
+- Record the machine ID, so the priority can depend on how critical the machine is.
+- Alert the maintenance team when something is High.
+- Replace the command line with an API with login, and SQLite with PostgreSQL.
+- Remove personal details before sending text to an outside API.
+- Track API errors, response time, cost and how often the backup rules are used.
 
 ## Task 4
 
-1. **Evaluation set** of questions with known answers, to measure retrieval and
-   faithfulness and to tune chunk size, number of chunks and cut-off.
-2. **Better retrieval**: combine keyword and vector search, and re-rank the results.
-3. **Answer verification**: a second check that each claim is supported by its citation.
-4. **More formats**: PDF and Word manuals, with page numbers in citations.
-5. **Document versioning and access control**, so users see current, permitted documents.
-6. **Incremental indexing** that re-embeds only changed documents.
-7. **Conversation history** for follow-up questions.
-8. **Structured log storage** with rotation, in place of one growing JSON file.
+Here too, testing comes first: a list of questions with known answers, used to tune the chunk size, number of chunks and cut-off properly. After that:
+
+- Combine keyword search with vector search and re-rank the results, since the right chunk sometimes ranks low.
+- Check each statement in the answer against its source.
+- Support PDF and Word manuals, with page numbers in the sources.
+- Keep track of document versions and who is allowed to see them.
+- Only re-embed the documents that changed.
+- Support follow-up questions.
+- Store the logs in a database instead of one growing JSON file.

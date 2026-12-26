@@ -1,6 +1,8 @@
 # Architecture
 
-## Task 1: Intelligent Maintenance Agent
+## Task 1
+
+If Gemini can't be used, the keyword rules take over, so every valid complaint is saved.
 
 ```mermaid
 flowchart TD
@@ -19,7 +21,9 @@ flowchart TD
     H --> I[Display result]
 ```
 
-## Task 4: Retrieval-Based AI Assistant
+## Task 4
+
+The top part only runs when a document or setting changes. The bottom part runs for every question.
 
 ```mermaid
 flowchart TD

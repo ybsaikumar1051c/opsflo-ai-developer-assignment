@@ -2,22 +2,19 @@
 
 ## Task 1
 
-- Each complaint is in English and gets exactly one category: Electrical, Mechanical,
-  Sensor or Unknown.
-- Motor overheating or a burning smell counts as Electrical, as in the reference guide.
-- A stopped machine with no stated cause is Unknown, but still High priority.
-- Damaged wiring is always High because it is a safety hazard.
-- Unusual noise is Medium unless the complaint calls it minor.
-- Priority is based only on what the complaint says; the agent does not know how critical
-  the machine is.
-- SQLite and a single local user are sufficient for this demonstration.
-- Complaints contain no confidential data, because they are sent to an external API.
+- Complaints are in English, and each one gets a single category.
+- An overheating motor or a burning smell from it counts as Electrical.
+- If a machine has stopped and nobody says why, the category is Unknown but the priority is still High.
+- Damaged wiring is always High because someone could get hurt.
+- Unusual noise is Medium unless the complaint says it is minor.
+- The program only knows what is written in the complaint. It doesn't know how important that machine is to production.
+- There is one user on one computer, so SQLite is enough.
+- Complaints don't contain anything confidential, since they are sent to Gemini.
 
 ## Task 4
 
-- The documents were written for this project and are treated as the source of truth.
-- A question the documents do not answer should be refused, not answered from general
-  knowledge.
-- Documents and questions are in English, and documents are plain text.
-- The document set is small enough to re-embed completely when any document changes.
-- Each question stands alone; there is no conversation history.
+- The documents are correct. The assistant doesn't question them.
+- If the documents don't have the answer, saying so is better than answering from general knowledge.
+- Everything is in English and in plain text files.
+- There are only a few documents, so rebuilding the whole index after a change is fine.
+- Each question is separate from the one before.
