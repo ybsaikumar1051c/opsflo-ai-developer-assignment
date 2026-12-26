@@ -12,3 +12,12 @@
   the machine is.
 - SQLite and a single local user are sufficient for this demonstration.
 - Complaints contain no confidential data, because they are sent to an external API.
+
+## Task 4
+
+- The documents were written for this project and are treated as the source of truth.
+- A question the documents do not answer should be refused, not answered from general
+  knowledge.
+- Documents and questions are in English, and documents are plain text.
+- The document set is small enough to re-embed completely when any document changes.
+- Each question stands alone; there is no conversation history.

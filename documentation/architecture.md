@@ -18,3 +18,24 @@ flowchart TD
     G --> H[(SQLite)]
     H --> I[Display result]
 ```
+
+## Task 4: Retrieval-Based AI Assistant
+
+```mermaid
+flowchart TD
+    subgraph Ingestion [Ingestion: only when something changes]
+        A[Documents] --> B[Chunking] --> C[Local embedding model] --> D[(ChromaDB)]
+    end
+    subgraph Answering [Question answering]
+        Q[User question] --> E[Embed with the same model] --> F[Top 5 similar chunks]
+        F --> G{Any above the cut-off?}
+        G -- yes --> H[Gemini: answer + cited chunks]
+        H --> I{Answerable, with a valid citation?}
+        I -- yes --> J[Answer with sources]
+        I -- no --> K[Not enough information]
+        G -- no --> K
+    end
+    D --> F
+    J --> L[Display and log with retrieved chunks]
+    K --> L
+```
