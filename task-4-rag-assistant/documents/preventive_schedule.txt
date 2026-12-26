@@ -1,0 +1,16 @@
+PREVENTIVE MAINTENANCE SCHEDULE
+
+Daily checks
+Operators listen for unusual noise, look for leaks, confirm that all guards are in place and test the emergency stop at the start of the first shift.
+
+Weekly tasks
+Inspect conveyor belt condition and tension. Clean the rollers. Check the pump for seal leaks. Clean the motor cooling vents.
+
+Monthly tasks
+Lubricate the roller bearings. Check roller alignment. Tighten the motor mounting bolts. Check the hydraulic oil level and top it up if it is below the minimum mark.
+
+Yearly tasks
+Replace the hydraulic oil and filter. Measure the insulation resistance of all motors. Replace the pump mechanical seal. Review the maintenance records and update this schedule.
+
+Record keeping
+Record every completed task in the maintenance log with the date, the machine number, the work done and the technician's name. Keep records for five years.

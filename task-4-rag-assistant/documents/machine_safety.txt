@@ -1,0 +1,13 @@
+MACHINE SAFETY INSTRUCTIONS
+
+Before any repair: lockout and tagout
+Stop the machine using the normal stop control. Switch off and isolate the main power supply. Fit your personal padlock and a tag with your name to the isolator. Release stored energy, including hydraulic pressure, compressed air and raised loads. Try to start the machine to confirm that it is isolated. Only then begin the repair.
+
+Protective equipment
+Wear safety glasses, cut-resistant gloves and safety footwear for all maintenance work. Wear hearing protection where noise exceeds 85 dB. Do not wear loose clothing, jewellery or gloves near rotating parts that are running.
+
+After a repair
+Refit all guards before restoring power. Check that no tools or people are inside the machine area. Only the person who fitted a padlock may remove it. Run the machine without load for five minutes and watch for abnormal noise or movement.
+
+Electrical fire
+Press the emergency stop, isolate the power and raise the alarm. Use only a carbon dioxide (CO2) extinguisher on electrical equipment. Never use water. Leave the area if the fire is not out after one extinguisher.

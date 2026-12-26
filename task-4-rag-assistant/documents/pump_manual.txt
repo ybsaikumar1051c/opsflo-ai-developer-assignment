@@ -1,0 +1,13 @@
+CENTRIFUGAL PUMP - OPERATION AND MAINTENANCE
+
+Starting the pump
+Open the suction valve fully. Fill the pump casing with liquid and release trapped air through the vent. Keep the discharge valve closed, start the motor, then open the discharge valve slowly. Never run the pump dry, because the mechanical seal is damaged within seconds.
+
+Low flow or no flow
+Check that the suction valve is fully open and the suction strainer is clean. Release any trapped air through the vent. Confirm that the motor turns in the direction of the arrow on the casing. A worn impeller also reduces flow.
+
+Cavitation
+Cavitation sounds like gravel moving through the pump. It is caused by low pressure at the pump inlet. Open the suction valve fully, clean the suction strainer and lower the liquid temperature if possible. Prolonged cavitation destroys the impeller.
+
+Seal leaks
+A few drops per minute from a new mechanical seal is normal during the first hour. If the leak continues or becomes a steady stream, stop the pump and replace the seal.

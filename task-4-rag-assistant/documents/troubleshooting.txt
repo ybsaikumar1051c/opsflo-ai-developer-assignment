@@ -1,0 +1,13 @@
+EQUIPMENT TROUBLESHOOTING GUIDE
+
+Conveyor belt vibrating or shaking
+Likely causes are uneven belt tension, misaligned rollers, a worn roller bearing or material built up on a roller. Stop the conveyor, clean the rollers, then check belt tension and roller alignment. Spin each roller by hand and replace any bearing that feels rough. If vibration continues, check the motor mounting bolts.
+
+Conveyor belt slipping
+Likely causes are low belt tension, a wet or greasy belt or an overloaded conveyor. Clean and dry the belt, reduce the load, then correct the tension.
+
+Electric motor overheating
+Likely causes are blocked cooling vents, overload, low supply voltage or worn bearings. Stop the motor and let it cool for at least 30 minutes. Clean the vents, check that the shaft turns freely and compare the running current with the motor nameplate. Do not restart the motor if there is a burning smell; call an electrician.
+
+Machine will not start
+Check that the emergency stop is released, all guards are closed and the main isolator is on. Then check for a tripped breaker. Reset a tripped breaker only once. If it trips again, call an electrician.

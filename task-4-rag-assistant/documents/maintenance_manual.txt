@@ -1,0 +1,13 @@
+INDUSTRIAL CONVEYOR BELT - MAINTENANCE MANUAL
+
+Belt inspection
+Inspect the conveyor belt with the machine stopped and isolated. Look for cuts, frayed edges, worn splices and material stuck to the belt. Replace the belt if a cut exposes the inner fabric or if an edge is frayed by more than 10 mm.
+
+Belt tension
+Check tension at the midpoint between two rollers. Press down firmly by hand: the belt should deflect between 10 mm and 15 mm. Too little tension makes the belt slip. Too much tension overloads the bearings. Adjust both tensioning screws by equal amounts so that the belt stays centred.
+
+Roller alignment
+Rollers must sit at right angles to the direction of travel. If the belt drifts to one side, adjust the roller nearest to where the drift begins, a quarter turn at a time. Let the belt complete three full revolutions before adjusting again.
+
+Lubrication
+Lubricate the roller bearings with lithium-based grease. Apply two pump strokes per bearing and wipe away the excess. Never apply grease or oil to the belt surface, because it causes slipping.

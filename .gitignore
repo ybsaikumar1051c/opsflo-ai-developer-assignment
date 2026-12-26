@@ -6,3 +6,8 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 *.db
+
+# Task 4 runtime files (rebuilt or appended on each run)
+task-4-rag-assistant/vector_db/*
+!task-4-rag-assistant/vector_db/.gitkeep
+task-4-rag-assistant/logs/*.json
